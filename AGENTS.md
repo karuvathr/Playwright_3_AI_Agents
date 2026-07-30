@@ -1,0 +1,1 @@
+C:/Users/RoshKP/OneDrive - Bridgenext/Documents/Playwright_3_AI_Agents/.github/copilot-instructions.md
